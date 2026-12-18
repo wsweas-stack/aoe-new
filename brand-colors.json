@@ -1,0 +1,22 @@
+{
+  "brand": "Arab Orange Economy (AOE)",
+  "source": "User-uploaded brand artwork: WhatsApp-Image-2026-08-13-at-3.07.28-PM.webp",
+  "sampling": {
+    "method": "RGB pixel-frequency sampling; anti-aliased edge pixels excluded when selecting dominant colors",
+    "primary": "Most frequent orange sample in the artwork",
+    "paper": "Dominant near-white sample in the artwork",
+    "secondaryAndInk": "Deep navy approved by the user as a complementary secondary color; the original orange remains the primary identity color."
+  },
+  "tokens": {
+    "brand-primary": "#F45E08",
+    "brand-secondary": "#172D46",
+    "brand-ink": "#172D46",
+    "brand-paper": "#FCF8F2"
+  },
+  "notes": [
+    "The orange primary is sampled from the user-uploaded brand artwork.",
+    "The user explicitly approved adding navy and coordinated neutral tones in the current revision.",
+    "The square uploaded artwork is a brand reference, not the original transparent horizontal logo asset.",
+    "All remaining shades are derived with CSS color-mix() from the approved orange, navy and paper tokens."
+  ]
+}

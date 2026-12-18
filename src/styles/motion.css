@@ -1,0 +1,27 @@
+.reveal { opacity: 0; transform: translateY(26px); transition: opacity .8s var(--ease-out), transform .8s var(--ease-out); transition-delay: var(--reveal-delay, 0ms); }
+.reveal--fade { transform: none; }
+.reveal--scale { transform: scale(.96); }
+.reveal.is-visible { opacity: 1; transform: none; }
+@keyframes featured-ticker { from { transform: translateX(0); } to { transform: translateX(50%); } }
+@keyframes draw-event-path { to { stroke-dashoffset: 0; } }
+@keyframes event-dot-hover {
+  from { transform: translateY(0) scale(1); }
+  to { transform: translateY(-7px) scale(1.12); }
+}
+@keyframes event-dot-touch {
+  0% { transform: scale(1); }
+  45% { transform: translateY(-10px) scale(1.28); }
+  100% { transform: translateY(0) scale(1); }
+}
+@keyframes testimonial-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(50%); } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  .reveal { opacity: 1; transform: none; }
+  .featured-ticker__track { animation: none !important; }
+  .event-timeline__path path { stroke-dashoffset: 0 !important; }
+  .event-node a:hover .event-node__dot,
+  .event-node a:focus-visible .event-node__dot,
+  .event-node a:active .event-node__dot,
+  .event-node a.is-pressed .event-node__dot { animation: none !important; }
+}

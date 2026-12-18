@@ -1,0 +1,139 @@
+html[data-theme="signature-dark"] {
+  --bg: var(--brand-ink);
+  --ink: var(--brand-paper);
+  --surface: color-mix(in srgb, var(--brand-ink) 88%, var(--brand-paper));
+  --surface-strong: color-mix(in srgb, var(--brand-ink) 76%, var(--brand-primary));
+  --mut: color-mix(in srgb, var(--brand-paper) 92%, var(--brand-ink));
+  --line: color-mix(in srgb, var(--brand-paper) 20%, transparent);
+  --line-strong: color-mix(in srgb, var(--brand-paper) 38%, transparent);
+  --accent-wash: color-mix(in srgb, var(--brand-primary) 22%, var(--brand-ink));
+}
+html[data-theme="glow"] {
+  --bg: color-mix(in srgb, var(--brand-ink) 88%, var(--brand-primary));
+  --ink: var(--brand-paper);
+  --surface: color-mix(in srgb, var(--brand-ink) 80%, var(--brand-primary));
+  --surface-strong: color-mix(in srgb, var(--brand-primary) 30%, var(--brand-ink));
+  --mut: color-mix(in srgb, var(--brand-paper) 92%, var(--brand-ink));
+  --line: color-mix(in srgb, var(--brand-primary) 48%, transparent);
+  --accent-wash: color-mix(in srgb, var(--brand-primary) 24%, var(--brand-ink));
+}
+html[data-theme="soft"] {
+  --bg: var(--brand-paper);
+  --ink: var(--brand-ink);
+  --surface: color-mix(in srgb, var(--brand-primary) 8%, var(--brand-paper));
+  --surface-strong: color-mix(in srgb, var(--brand-primary) 18%, var(--brand-paper));
+  --accent-wash: color-mix(in srgb, var(--brand-primary) 13%, var(--brand-paper));
+}
+html[data-theme="bold"] {
+  --bg: var(--brand-ink);
+  --ink: var(--brand-paper);
+  --surface: color-mix(in srgb, var(--brand-ink) 90%, var(--brand-primary));
+  --surface-strong: color-mix(in srgb, var(--brand-ink) 82%, var(--brand-primary));
+  --mut: color-mix(in srgb, var(--brand-paper) 92%, var(--brand-ink));
+  --line: color-mix(in srgb, var(--brand-paper) 25%, transparent);
+  --accent-wash: color-mix(in srgb, var(--brand-primary) 24%, var(--brand-ink));
+}
+html[data-theme="ink"] {
+  --bg: var(--brand-ink);
+  --ink: var(--brand-paper);
+  --surface: color-mix(in srgb, var(--brand-ink) 92%, var(--brand-paper));
+  --surface-strong: color-mix(in srgb, var(--brand-ink) 78%, var(--brand-primary));
+  --mut: color-mix(in srgb, var(--brand-paper) 92%, var(--brand-ink));
+  --line: color-mix(in srgb, var(--brand-paper) 18%, transparent);
+  --accent-wash: color-mix(in srgb, var(--brand-primary) 18%, var(--brand-ink));
+}
+html[data-theme="paper"] {
+  --bg: var(--brand-paper);
+  --ink: var(--brand-ink);
+  --surface: var(--brand-paper);
+  --surface-strong: color-mix(in srgb, var(--brand-paper) 96%, var(--brand-ink));
+  --line: color-mix(in srgb, var(--brand-ink) 12%, transparent);
+  --accent-wash: var(--brand-paper);
+}
+html[data-theme="duotone"] {
+  --bg: color-mix(in srgb, var(--brand-paper) 76%, var(--brand-primary));
+  --ink: var(--brand-ink);
+  --surface: color-mix(in srgb, var(--brand-primary) 18%, var(--brand-paper));
+  --surface-strong: color-mix(in srgb, var(--brand-primary) 32%, var(--brand-paper));
+  --accent-wash: color-mix(in srgb, var(--brand-primary) 24%, var(--brand-paper));
+}
+html[data-theme="dusk"] {
+  --bg: color-mix(in srgb, var(--brand-ink) 72%, var(--brand-primary));
+  --ink: var(--brand-paper);
+  --surface: color-mix(in srgb, var(--brand-ink) 82%, var(--brand-primary));
+  --mut: color-mix(in srgb, var(--brand-paper) 92%, var(--brand-ink));
+  --line: color-mix(in srgb, var(--brand-paper) 22%, transparent);
+  --accent-wash: color-mix(in srgb, var(--brand-primary) 30%, var(--brand-ink));
+}
+html[data-theme="dawn"] {
+  --bg: color-mix(in srgb, var(--brand-paper) 90%, var(--brand-primary));
+  --ink: var(--brand-ink);
+  --surface: color-mix(in srgb, var(--brand-paper) 80%, var(--brand-primary));
+  --surface-strong: color-mix(in srgb, var(--brand-paper) 70%, var(--brand-primary));
+  --accent-wash: color-mix(in srgb, var(--brand-primary) 14%, var(--brand-paper));
+}
+html[data-theme="contrast"] {
+  --bg: var(--brand-paper);
+  --ink: var(--brand-ink);
+  --surface: var(--brand-paper);
+  --surface-strong: color-mix(in srgb, var(--brand-ink) 6%, var(--brand-paper));
+  --mut: var(--brand-ink);
+  --line: color-mix(in srgb, var(--brand-ink) 42%, transparent);
+  --line-strong: color-mix(in srgb, var(--brand-ink) 68%, transparent);
+}
+html[data-theme="print"] {
+  --bg: var(--brand-paper);
+  --ink: var(--brand-ink);
+  --surface: var(--brand-paper);
+  --surface-strong: var(--brand-paper);
+  --mut: var(--brand-ink);
+  --line: color-mix(in srgb, var(--brand-ink) 18%, transparent);
+  --accent-wash: var(--brand-paper);
+}
+html[data-theme="focus"] {
+  --bg: color-mix(in srgb, var(--brand-paper) 96%, var(--brand-primary));
+  --ink: var(--brand-ink);
+  --surface: color-mix(in srgb, var(--brand-paper) 92%, var(--brand-ink));
+  --surface-strong: color-mix(in srgb, var(--brand-paper) 84%, var(--brand-primary));
+  --accent-wash: color-mix(in srgb, var(--brand-primary) 8%, var(--brand-paper));
+}
+html[data-theme="mono"] {
+  --bg: var(--brand-paper);
+  --ink: var(--brand-ink);
+  --surface: color-mix(in srgb, var(--brand-paper) 96%, var(--brand-ink));
+  --surface-strong: color-mix(in srgb, var(--brand-paper) 88%, var(--brand-ink));
+  --accent-wash: color-mix(in srgb, var(--brand-ink) 8%, var(--brand-paper));
+}
+
+html[data-mode="dark"] {
+  --bg: var(--brand-ink);
+  --ink: var(--brand-paper);
+  --surface: color-mix(in srgb, var(--brand-ink) 88%, var(--brand-paper));
+  --surface-strong: color-mix(in srgb, var(--brand-ink) 76%, var(--brand-primary));
+  --mut: color-mix(in srgb, var(--brand-paper) 92%, var(--brand-ink));
+  --line: color-mix(in srgb, var(--brand-paper) 20%, transparent);
+  --line-strong: color-mix(in srgb, var(--brand-paper) 38%, transparent);
+  --accent-wash: color-mix(in srgb, var(--brand-primary) 22%, var(--brand-ink));
+}
+html[data-mode="light"] {
+  --bg: var(--brand-paper);
+  --ink: var(--brand-ink);
+  --surface: color-mix(in srgb, var(--brand-paper) 92%, var(--brand-ink));
+  --surface-strong: color-mix(in srgb, var(--brand-paper) 82%, var(--brand-primary));
+  --mut: color-mix(in srgb, var(--brand-ink) 92%, var(--brand-paper));
+  --line: color-mix(in srgb, var(--brand-ink) 16%, transparent);
+  --line-strong: color-mix(in srgb, var(--brand-ink) 36%, transparent);
+  --accent-wash: color-mix(in srgb, var(--brand-primary) 12%, var(--brand-paper));
+}
+@media (prefers-color-scheme: dark) {
+  html[data-mode="auto"] {
+    --bg: var(--brand-ink);
+    --ink: var(--brand-paper);
+    --surface: color-mix(in srgb, var(--brand-ink) 88%, var(--brand-paper));
+    --surface-strong: color-mix(in srgb, var(--brand-ink) 76%, var(--brand-primary));
+    --mut: color-mix(in srgb, var(--brand-paper) 92%, var(--brand-ink));
+    --line: color-mix(in srgb, var(--brand-paper) 20%, transparent);
+    --line-strong: color-mix(in srgb, var(--brand-paper) 38%, transparent);
+    --accent-wash: color-mix(in srgb, var(--brand-primary) 22%, var(--brand-ink));
+  }
+}

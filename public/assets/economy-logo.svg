@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">شركة الاقتصاد البرتقالي العربي للابتكار والتكنولوجيا</title>
+  <desc id="desc">شعار الشركة باللون البرتقالي والرمادي والأبيض</desc>
+  <rect width="1024" height="1024" fill="#f37021"/>
+  <g fill="none" stroke="#fff" stroke-width="22">
+    <path d="M150 250V106h574v39"/>
+    <path d="M150 250v32"/>
+  </g>
+  <circle cx="690" cy="430" r="240" fill="#d8d8d6" stroke="#c5c5c2" stroke-width="2"/>
+  <text x="690" y="357" fill="#e85d17" font-family="Arial,Tahoma,sans-serif" font-size="88" font-weight="700" text-anchor="middle" direction="rtl">شركة</text>
+  <text x="464" y="470" fill="#fff" font-family="Arial,Tahoma,sans-serif" font-size="62" font-weight="700" text-anchor="middle" direction="rtl">الاقتصاد البرتقالي العربي</text>
+  <text x="386" y="548" fill="#fff" font-family="Arial,Tahoma,sans-serif" font-size="62" font-weight="700" text-anchor="middle" direction="rtl">لابتكار والتكنولوجيا</text>
+  <text x="438" y="625" fill="#fff" font-family="Georgia,serif" font-size="43" font-weight="700" text-anchor="middle">Arab Orange Economy Company</text>
+  <text x="438" y="678" fill="#fff" font-family="Georgia,serif" font-size="43" font-weight="700" text-anchor="middle">for innovation and technology</text>
+  <g fill="none" stroke="#fff" stroke-width="14">
+    <path d="M150 839h266"/>
+    <path d="M520 839h234"/>
+    <path d="M150 839v52h78v-52"/>
+    <path d="M754 839v52h78v-52"/>
+  </g>
+  <text x="512" y="886" fill="#fff" font-family="Georgia,serif" font-size="74" letter-spacing="44" text-anchor="middle">AOEC</text>
+</svg>

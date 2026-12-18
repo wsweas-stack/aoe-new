@@ -1,0 +1,68 @@
+:root {
+  /* Sampled orange identity plus navy and paper tones explicitly approved by the user. */
+  --brand-primary: #F45E08;
+  --brand-secondary: #172D46;
+  --brand-ink: #172D46;
+  --brand-paper: #FCF8F2;
+  --brand-orange-deep: color-mix(in srgb, var(--brand-primary) 72%, var(--brand-ink));
+  --brand-sand: color-mix(in srgb, var(--brand-paper) 88%, var(--brand-primary));
+
+  --brand-50: color-mix(in srgb, var(--brand-primary) 8%, var(--brand-paper));
+  --brand-100: color-mix(in srgb, var(--brand-primary) 18%, var(--brand-paper));
+  --brand-300: color-mix(in srgb, var(--brand-primary) 55%, var(--brand-paper));
+  --brand-500: var(--brand-primary);
+  --brand-700: color-mix(in srgb, var(--brand-primary) 75%, var(--brand-ink));
+  --brand-900: color-mix(in srgb, var(--brand-primary) 35%, var(--brand-ink));
+
+  --bg: var(--brand-paper);
+  --ink: var(--brand-ink);
+  --surface: color-mix(in srgb, var(--brand-paper) 92%, var(--brand-ink));
+  --surface-strong: color-mix(in srgb, var(--brand-paper) 82%, var(--brand-primary));
+  --mut: color-mix(in srgb, var(--brand-ink) 76%, var(--brand-paper));
+  --line: color-mix(in srgb, var(--brand-ink) 16%, transparent);
+  --line-strong: color-mix(in srgb, var(--brand-ink) 36%, transparent);
+  --accent-wash: color-mix(in srgb, var(--brand-primary) 12%, var(--brand-paper));
+  --accent-deep: var(--brand-secondary);
+
+  --font-ar: "IBM Plex Sans Arabic", "IBM Plex Fallback", "Noto Sans Arabic", Tahoma, sans-serif;
+  --font-display: "IBM Plex Sans Arabic", "IBM Plex Fallback", "Noto Sans Arabic", Tahoma, sans-serif;
+  --fs-sm: .95rem;
+  --fs-md: 1.0625rem;
+  --fs-lg: 1.3125rem;
+  --fs-xl: clamp(1.625rem, 3vw, 2.125rem);
+  --fs-2xl: clamp(2.125rem, 5vw, 3.375rem);
+  --fs-hero: clamp(2.65rem, 6.8vw, 5.65rem);
+  --lh-body: 1.9;
+  --lh-title: 1.2;
+
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-6: 24px;
+  --s-8: 32px;
+  --s-12: 48px;
+  --s-20: 80px;
+  --s-32: 128px;
+
+  --r-sm: 12px;
+  --r-md: 24px;
+  --r-lg: 48px;
+  --r-pill: 999px;
+  --r-blob-a: 48px 12px 48px 12px;
+  --r-blob-b: 12px 48px 12px 48px;
+  --r-leaf: 120px 20px 20px 20px;
+
+  --ease-out: cubic-bezier(.2, .7, .2, 1);
+  --ease-io: cubic-bezier(.65, 0, .35, 1);
+  --t-fast: .18s;
+  --t-base: .3s;
+  --t-slow: .8s;
+  --hair: 1px solid var(--line);
+  --glow: 0 12px 36px color-mix(in srgb, var(--brand-primary) 25%, transparent);
+  --shell: min(1380px, calc(100% - clamp(36px, 5vw, 72px)));
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-ar); }

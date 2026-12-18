@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 384" role="img" aria-labelledby="title">
+  <title id="title">الاقتصاد البرتقالي العربي</title>
+  <rect width="1024" height="384" fill="#fbf1df"/>
+  <g fill="none" stroke="#e85a12" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" opacity=".95">
+    <path d="M20 118c34 0 34 46 68 46s34-46 68-46 34 46 68 46 34-46 68-46 34 46 68 46"/>
+    <path d="M368 118c34 0 34 46 68 46s34-46 68-46 34 46 68 46 34-46 68-46 34 46 68 46"/>
+    <path d="M704 118c34 0 34 46 68 46s34-46 68-46 34 46 68 46 34-46 68-46"/>
+  </g>
+  <g fill="#bf4112" opacity=".82">
+    <circle cx="87" cy="98" r="18"/><circle cx="215" cy="98" r="18"/><circle cx="343" cy="98" r="18"/>
+    <circle cx="471" cy="98" r="18"/><circle cx="599" cy="98" r="18"/><circle cx="727" cy="98" r="18"/>
+    <circle cx="855" cy="98" r="18"/><circle cx="983" cy="98" r="18"/>
+  </g>
+  <g fill="#fff1ad" opacity=".95">
+    <rect x="55" y="58" width="18" height="70"/><rect x="183" y="58" width="18" height="70"/>
+    <rect x="311" y="58" width="18" height="70"/><rect x="439" y="58" width="18" height="70"/>
+    <rect x="567" y="58" width="18" height="70"/><rect x="695" y="58" width="18" height="70"/>
+    <rect x="823" y="58" width="18" height="70"/><rect x="951" y="58" width="18" height="70"/>
+  </g>
+  <path d="M0 225C180 202 310 249 470 220s322-10 554 12v62H0z" fill="#18205f"/>
+  <path d="M0 246c170-30 300 18 470-10s320-8 554 14" fill="none" stroke="#05052f" stroke-width="24"/>
+  <path d="M0 300h1024v84H0z" fill="#fbf1df"/>
+</svg>
