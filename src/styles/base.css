@@ -1650,9 +1650,9 @@ body { font-size: 1.0625rem; line-height: 1.9; }
   .main-nav { position: relative; inset: auto; width: 100%; flex-basis: 100%; padding: 0; visibility: hidden; pointer-events: none; opacity: 0; }
   .main-nav--open { padding: 8px 0 12px; visibility: visible; pointer-events: auto; opacity: 1; }
   .main-nav a { font-size: clamp(16px, 5vw, 21px); padding-block: 10px; }
-  .hero-section { padding-block: 82px 28px; }
+  .hero-section { padding-block: 32px 28px; }
   .hero-section .hero-shell { display: grid; grid-template-columns: 1fr; min-height: 0; }
-  .hero-section .hero-copy h1 { max-width: 620px; font-size: clamp(1.85rem, 8.8vw, 2.45rem); line-height: 1.22; margin-block: 17px 12px; }
+  .hero-section .hero-copy h1 { max-width: 620px; font-size: clamp(1.85rem, 8.8vw, 2.45rem); line-height: 1.22; margin-block: 10px 12px; }
   .hero-section .hero-description { font-size: clamp(.84rem, 3.5vw, .94rem); line-height: 1.75; }
   .hero-section .hero-art { position: relative; width: 100%; min-height: 300px; margin-block-start: 12px; }
   .hero-cta { margin-block-start: 19px; }
@@ -1700,7 +1700,7 @@ body { font-size: 1.0625rem; line-height: 1.9; }
   :root { --shell: calc(100% - 24px); }
   .header-inner { gap: 8px; }
   .theme-select-wrap select { max-width: 68px; }
-  .hero-section .hero-copy h1 { font-size: clamp(1.72rem, 9vw, 2.15rem); }
+  .hero-section .hero-copy h1 { font-size: clamp(1.72rem, 9vw, 2.15rem); margin-block-start: 8px; }
   .hero-section .hero-description { font-size: .84rem; }
   .section-heading h2 { font-size: 1.38rem; }
   .native-slider > * { flex-basis: 88%; }
