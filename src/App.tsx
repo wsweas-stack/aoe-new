@@ -673,10 +673,10 @@ function IconPin() {
 function SocialMarks() {
   return (
     <div className="social-marks" aria-label="شبكات التواصل الاجتماعي">
-      <span aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13.8 20v-6.3h2.1l.3-2.5h-2.4V9.6c0-.7.2-1.2 1.2-1.2H16V6.1c-.2 0-.9-.1-1.8-.1-1.8 0-3 1.1-3 3.1v1.8H9v2.5h2.2V20" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
-      <span aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5" stroke="currentColor" strokeWidth="1.6" /><circle cx="12" cy="12" r="3.6" stroke="currentColor" strokeWidth="1.6" /><circle cx="16.5" cy="7.5" r="1" fill="currentColor" /></svg></span>
-      <span aria-label="X" title="X"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4.5h4l4.1 5.5 4.7-5.5h1.7l-5.6 6.6L20 19.5h-4l-4.4-5.9-5 5.9H4.9l6-7L5 4.5Z" fill="currentColor" /></svg></span>
-      <span aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="4" stroke="currentColor" strokeWidth="1.6" /><path d="m10.3 9.4 4.4 2.6-4.4 2.6V9.4Z" fill="currentColor" /></svg></span>
+      <a href="https://www.facebook.com/people/%D9%85%D9%86%D8%B5%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/pfbid0ofMNYZzVnCUgjMpTaQo7KmfHFwiTqfkw2JNdWbCcjA6kbwiMYeb1GbZ74wYvx8nql/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13.8 20v-6.3h2.1l.3-2.5h-2.4V9.6c0-.7.2-1.2 1.2-1.2H16V6.1c-.2 0-.9-.1-1.8-.1-1.8 0-3 1.1-3 3.1v1.8H9v2.5h2.2V20" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /></svg></a>
+      <a href="https://www.instagram.com/aoep.2025?igsh=MW56aHZ2cXFoZmtzcg==" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5" stroke="currentColor" strokeWidth="1.6" /><circle cx="12" cy="12" r="3.6" stroke="currentColor" strokeWidth="1.6" /><circle cx="16.5" cy="7.5" r="1" fill="currentColor" /></svg></a>
+      <a href="https://x.com/aoep2025" target="_blank" rel="noopener noreferrer" aria-label="X" title="X"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4.5h4l4.1 5.5 4.7-5.5h1.7l-5.6 6.6L20 19.5h-4l-4.4-5.9-5 5.9H4.9l6-7L5 4.5Z" fill="currentColor" /></svg></a>
+      <a href="https://www.youtube.com/@%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D8%A7%D9%84%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="4" stroke="currentColor" strokeWidth="1.6" /><path d="m10.3 9.4 4.4 2.6-4.4 2.6V9.4Z" fill="currentColor" /></svg></a>
     </div>
   );
 }
@@ -902,7 +902,7 @@ function App() {
   const meta = pageMeta[path];
   const isHome = path === '/';
   const isArticle = !isHome && !meta;
-  return <div className={`app-shell ${isHome ? 'app-shell--home' : 'app-shell--interior'}`}><Header />{isHome ? <HomePage /> : meta ? <InnerPage meta={meta} /> : isArticle ? <ArticlePage /> : <HomePage />}</div>;
+  return <div className={`app-shell ${isHome ? 'app-shell--home' : 'app-shell--interior'} ${meta?.kind === 'about' ? 'app-shell--about' : ''}`}><Header />{isHome ? <HomePage /> : meta ? <InnerPage meta={meta} /> : isArticle ? <ArticlePage /> : <HomePage />}</div>;
 }
 
 export default App;
