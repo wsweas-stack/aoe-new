@@ -16,7 +16,8 @@ a { color: inherit; text-decoration: none; }
 .app-shell--interior main,
 .app-shell--interior .inner-page-content,
 .app-shell--interior .page-hero {
-  background-color: transparent;
+  background-color: transparent !important;
+  background-image: none !important;
 }
 .app-shell--interior .site-footer {
   background: var(--brand-ink);
