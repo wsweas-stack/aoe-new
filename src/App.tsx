@@ -496,30 +496,33 @@ function OpinionsSection() {
 function OpinionsBook() {
   const [active, setActive] = useState(0);
   const [turning, setTurning] = useState<'next' | 'previous' | null>(null);
-  const [paused, setPaused] = useState(false);
   const timerRef = useRef<number | undefined>(undefined);
+  const turningRef = useRef<'next' | 'previous' | null>(null);
 
   const goTo = (direction: 'next' | 'previous') => {
-    if (turning) return;
+    if (turningRef.current) return;
+    turningRef.current = direction;
     setTurning(direction);
     window.clearTimeout(timerRef.current);
     timerRef.current = window.setTimeout(() => {
       setActive((index) => direction === 'next'
         ? (index + 1) % testimonials.length
         : (index + testimonials.length - 1) % testimonials.length);
+      turningRef.current = null;
       setTurning(null);
     }, 620);
   };
 
   useEffect(() => {
-    if (paused || turning) return;
-    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reduceMotion) return;
-    const timer = window.setInterval(() => goTo('next'), 8000);
+    const timer = window.setInterval(() => {
+      goTo('next');
+    }, 8000);
     return () => window.clearInterval(timer);
-  }, [paused, turning]);
+  }, []);
 
-  useEffect(() => () => window.clearTimeout(timerRef.current), []);
+  useEffect(() => () => {
+    window.clearTimeout(timerRef.current);
+  }, []);
 
   const currentIndex = active;
   const oppositeIndex = (active + 1) % testimonials.length;
@@ -542,13 +545,7 @@ function OpinionsBook() {
   );
 
   return (
-    <div
-      className={`opinions-book-wrap ${turning ? `is-turning is-turning--${turning}` : ''}`}
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
-      onFocus={() => setPaused(true)}
-      onBlur={() => setPaused(false)}
-    >
+    <div className={`opinions-book-wrap ${turning ? `is-turning is-turning--${turning}` : ''}`}>
       <div className="opinions-book" role="region" aria-label="سلايدر آراء وأقلام على شكل كتاب">
         <div className="opinions-book__back" aria-hidden="true" />
         <div className="opinions-book__pages">
